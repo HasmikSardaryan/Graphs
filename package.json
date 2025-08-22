@@ -1,0 +1,19 @@
+{
+  "name": "graph-module",
+  "version": "1.0.0",
+  "description": "A custom JavaScript Graph class implementation with weighted directed edges and essential graph algorithms",
+  "type": "module",
+  "main": "Graph.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "graph",
+    "algorithm",
+    "shortest-path",
+    "cycle-detection",
+    "dijkstra"
+  ],
+  "author": "",
+  "license": "MIT"
+} 
